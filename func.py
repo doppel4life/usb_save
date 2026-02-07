@@ -73,9 +73,3 @@ def read_config(config_path):
     except IndexError :
         return "check config format"
 
-L_arg = ("arg1", "arg2")
-path = os.getcwd()
-config_path = os.path.join(path, "config")
-if not os.path.exists(config_path):
-    gen_config(L_arg, path)
-print(read_config(config_path))

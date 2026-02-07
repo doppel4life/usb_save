@@ -1,2 +1,4 @@
-arg1 = arga
-arg2 = argb
+Source_dev = /dev/sdb1
+Mount_point = /mnt/usb
+Source_dir = DCIM
+Dest_dir = /home/doppel/Pictures/photo
